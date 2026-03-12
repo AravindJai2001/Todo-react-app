@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/todo-react-app/static/css/main.513c8f00.css",
-    "main.js": "/todo-react-app/static/js/main.6a976fbc.js",
-    "static/js/453.37b40076.chunk.js": "/todo-react-app/static/js/453.37b40076.chunk.js",
-    "index.html": "/todo-react-app/index.html",
-    "main.513c8f00.css.map": "/todo-react-app/static/css/main.513c8f00.css.map",
-    "main.6a976fbc.js.map": "/todo-react-app/static/js/main.6a976fbc.js.map",
-    "453.37b40076.chunk.js.map": "/todo-react-app/static/js/453.37b40076.chunk.js.map"
+    "main.css": "/Todo-react-app/static/css/main.513c8f00.css",
+    "main.js": "/Todo-react-app/static/js/main.e426b329.js",
+    "static/js/453.37b40076.chunk.js": "/Todo-react-app/static/js/453.37b40076.chunk.js",
+    "index.html": "/Todo-react-app/index.html",
+    "main.513c8f00.css.map": "/Todo-react-app/static/css/main.513c8f00.css.map",
+    "main.e426b329.js.map": "/Todo-react-app/static/js/main.e426b329.js.map",
+    "453.37b40076.chunk.js.map": "/Todo-react-app/static/js/453.37b40076.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.513c8f00.css",
-    "static/js/main.6a976fbc.js"
+    "static/js/main.e426b329.js"
   ]
 }
